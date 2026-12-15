@@ -135,7 +135,7 @@ const parseCliOptions = async (
       outputError('Cannot read file provided with --payloadFile, aborting');
       process.exit(1);
     }
-  } else if (cliOptions.payload?.trim() != '') {
+  } else if (cliOptions.payload?.trim()) {
     // ... no payloadFile provided, use the --payload information
     apiOptions.payload = cliOptions.payload!;
   } else {
